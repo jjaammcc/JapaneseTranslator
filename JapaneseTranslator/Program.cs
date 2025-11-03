@@ -1,11 +1,11 @@
+﻿using Newtonsoft.Json;
 using System;
-using System.IO;
 using System.Collections.Generic;
-using Newtonsoft.Json;
+using System.IO;
 
 namespace JapaneseTranslator
 {
-    class Program
+    internal class Program
     {
         static void Main(string[] args)
         {
@@ -57,9 +57,9 @@ namespace JapaneseTranslator
                 var progressTracker = new ProgressTracker(Path.Combine(exeDir, "progress.db"));
                 var ollamaClient = new OllamaClient(config);
                 var translationService = new TranslationService(
-                    ollamaClient, 
-                    progressTracker, 
-                    config.Prompt, 
+                    ollamaClient,
+                    progressTracker,
+                    config.Prompt,
                     config.BatchSize
                 );
 

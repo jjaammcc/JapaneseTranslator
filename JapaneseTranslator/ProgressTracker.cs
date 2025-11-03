@@ -18,8 +18,9 @@ namespace JapaneseTranslator
         private void InitializeDatabase()
         {
             bool dbExists = File.Exists(_dbPath);
-            
-            _connection = new SQLiteConnection($"Data Source={_dbPath};Version=3;");
+            SQLiteConnectionStringBuilder builder = new SQLiteConnectionStringBuilder();
+            builder.DataSource = _dbPath;
+            _connection = new SQLiteConnection(builder.ToString());
             _connection.Open();
 
             if (!dbExists)
