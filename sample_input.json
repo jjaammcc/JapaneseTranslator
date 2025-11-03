@@ -1,0 +1,12 @@
+{
+  "greeting1": "こんにちは",
+  "greeting2": "ありがとうございます",
+  "greeting3": "おはようございます",
+  "english_text": "Hello World",
+  "number_text": "12345",
+  "chinese_text": "你好世界",
+  "farewell": "さようなら",
+  "apology": "すみません",
+  "mixed1": "これはテストです",
+  "empty": ""
+}
